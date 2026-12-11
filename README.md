@@ -2,7 +2,9 @@
 
 **From data to sustainable giving.** A responsive, Arabic-first, right-to-left showcase for **RIFDAN**, a donation analytics project based on a historical sample of **40,930 donations** from Saudi Arabia's Ehsan platform. The website presents the proposed decision, supporting evidence, interactive visuals, and limitations in an accessible visual story.
 
-[![RIFDAN website preview — Arabic landing page](assets/website-preview.png)](https://ziyad-jammah.sa)
+<p align="center">
+  <a href="https://ziyad-jammah.sa"><img src="docs/rifdan.gif" width="860" alt="RIFDAN website scrolled on desktop and phone"></a>
+</p>
 
 **[Explore the live website](https://ziyad-jammah.sa)** · **[Open the interactive dashboard](https://ziyad-jammah.sa/dashboard/RIFDAN_Dashboard.html)** · **[Read the executive report](https://ziyad-jammah.sa/report/RIFDAN_Report.pdf)** · **[View the analytics repository](https://github.com/ziyadell/RIFDAN-Data-Analytics)**
 
